@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "outer_models": 40,
+  "outer_predictions": 1936,
+  "development_records": 242,
+  "historical_holdout_records": 61,
+  "checks": [
+    "source/data hashes",
+    "training-validation separation",
+    "historical holdout exclusion",
+    "one OOF prediction per record per repeat per model",
+    "labels match source data",
+    "finite probability range",
+    "confusion matrices and accuracy recomputed",
+    "all four serialized models reproduce all external metrics"
+  ],
+  "external_predictions": 2468
+}

@@ -1,0 +1,15 @@
+{
+  "age": 7,
+  "sex": 9,
+  "cp": 10,
+  "exang": 8,
+  "slope": 7,
+  "ca": 10,
+  "thal": 10,
+  "restecg": 6,
+  "thalach": 4,
+  "oldpeak": 4,
+  "chol": 4,
+  "fbs": 5,
+  "trestbps": 4
+}
