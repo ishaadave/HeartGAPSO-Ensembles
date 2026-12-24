@@ -1521,20 +1521,6 @@ No additional open-source software license is granted through this README.
 
 ---
 
-## Author
-
-### Isha Dave
-
-**Project Maintainer | Machine Learning Research & Development**
-
-[![GitHub](https://img.shields.io/badge/GitHub-ishaadave-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ishaadave)
-
-### Mohitrajsinh Jadeja
-
-**Contributor | Machine Learning Research & Development**
-
-[![GitHub](https://img.shields.io/badge/GitHub-jadeja--mohitrajsinh-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jadeja-mohitrajsinh)
-
 **Research Interests**
 
 - Machine Learning
@@ -1552,6 +1538,5 @@ No additional open-source software license is granted through this README.
 
 **Exploring robust machine learning through evolutionary optimization and availability-aware ensemble learning.**
 
-If you find this project useful, consider giving it a ⭐ on GitHub.
 
 </div>
