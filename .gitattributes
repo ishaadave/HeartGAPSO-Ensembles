@@ -1,8 +1,0 @@
-* text=auto eol=lf
-# Preserve exact byte hashes of baseline sources and UCI inputs.
-/src/*.py -text
-/research_compare.py -text
-*.data -text
-*.pkl binary
-*.pdf binary
-*.png binary
